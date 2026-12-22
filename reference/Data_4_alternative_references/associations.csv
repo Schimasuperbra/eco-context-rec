@@ -1,0 +1,5 @@
+axis,n,n_positive,fit_status,log_odds_per_sd,or_per_sd,or_lo,or_hi,x_mean,x_sd,method,indicator
+plot_mean_similarity,11899,363,ok,0.6015142222880892,1.8248799832843603,1.6936581250051075,1.9662686962765195,-0.13658421758393494,0.11904079894697978,individual-outcome unpenalised logistic maximum likelihood,plot_mean_similarity
+plot_mean_nearest,11899,363,ok,0.6144930758047019,1.8487192014899727,1.7176700831855207,1.9897666725494103,-0.0037317318014253695,0.11544149113384065,individual-outcome unpenalised logistic maximum likelihood,plot_mean_nearest
+mean_vector_similarity,11899,363,ok,0.60107137981304,1.8240720278275961,1.692949163092708,1.9653506645319598,-0.21011662674902992,0.18315684684679895,individual-outcome unpenalised logistic maximum likelihood,mean_vector_similarity
+pooled_nearest,11899,363,ok,0.7649611005135285,2.148910781503492,1.8854986314875077,2.4491227252808234,0.7685820886428361,0.10414623803647531,individual-outcome unpenalised logistic maximum likelihood,pooled_nearest

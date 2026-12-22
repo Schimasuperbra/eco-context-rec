@@ -1,0 +1,2 @@
+species,species_index,F,R,selected_plot_ids,n_plots_used,n_other_residents_min,nearest_species,n_original_occupied_plots,focal_contribution_after_exclusion,protocol_sha256,status
+lantana camara,56184,0.7463898062705994,0.8170590400695801,139332,1,16,mirabilis jalapa,19,0,a3dbb83b077a6186abb5ad74d573f655138af971a8179911cc50b0c8a5959ef5,ok

@@ -1,0 +1,3 @@
+indicator,auc,lo,hi,n,n_positive,n_countries,draws,estimand,direction
+F,0.8516353507397441,0.821875984744094,0.8762143382996582,8273654,46737,83,2000,pooled positive-unlabelled raw-score AUC,raw; not inverted
+R,0.8406459550285938,0.81186138995545,0.865739523760006,8273654,46737,83,2000,pooled positive-unlabelled raw-score AUC,raw; not inverted

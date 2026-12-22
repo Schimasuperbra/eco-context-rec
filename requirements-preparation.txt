@@ -1,0 +1,7 @@
+# Optional, for independent processing of source downloads.
+# These Python dependencies were not needed for the archived-corpus replay.
+-r requirements.txt
+h3
+global-land-mask
+pyreadr
+# R with readr and CoordinateCleaner is required for gbif-clean.

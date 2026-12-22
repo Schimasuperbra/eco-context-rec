@@ -1,0 +1,8 @@
+# Optional isolated environment for the historical indicator refit only.
+# Use CPython 3.10. Replaying the portable parameters uses requirements.txt.
+numpy==1.23.5
+scipy==1.10.0
+pandas==2.3.3
+scikit-learn==1.2.1
+joblib==1.1.1
+threadpoolctl==2.2.0

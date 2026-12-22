@@ -1,0 +1,3 @@
+axis,auc,lo,hi,n_countries,n_pairs,n_valid_bootstraps,estimand,interval
+fit,0.632576144291305,0.5167652211555711,0.7176938439696398,83,1396,2000,pooled assessed-pair AUC on the same records as the preceding local analysis,country-cluster percentile bootstrap 95%
+analogue,0.6033648119789008,0.5154705733313836,0.6693169038965757,83,1396,2000,pooled assessed-pair AUC on the same records as the preceding local analysis,country-cluster percentile bootstrap 95%

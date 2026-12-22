@@ -1,0 +1,3 @@
+axis,n,n_positive,fit_status,log_odds_per_sd,or_per_sd,or_lo,or_hi,x_mean,x_sd,method,indicator
+fit,11899,363,ok,0.9591031790472304,2.6093552992674103,2.2971802345893915,2.9639533612964164,0.7112628747103685,0.121992636257241,individual-outcome unpenalised logistic maximum likelihood,F
+analogue,11899,363,ok,0.8224613303836953,2.2760951709259647,2.0026572301027623,2.586867662244259,0.693778886127516,0.127108965409652,individual-outcome unpenalised logistic maximum likelihood,R

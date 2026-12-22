@@ -1,0 +1,3 @@
+unit,country,source,verified
+AUS.VIC,AUS,AUS.VIC case record in the supplied full-pool analysis,true
+AUS,AUS,Country code used by the supplied AUS.VIC case record,true
